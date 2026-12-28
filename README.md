@@ -10,6 +10,10 @@
 
 **[Download Dup3ADB.apk](Dup3ADB.apk)** from this repo, or open the [website](https://dup3r-panther.github.io/dup3adb/).
 
+### Mobile build: Dup3ADB-M
+
+**[Download Dup3ADB-M.apk](Dup3ADB-M.apk)** for the phone. This build has a normal full-screen phone menu and no VR overlay. Connect to the headset over Wi-Fi ADB: enter the headset IP and port (for example `192.168.1.50:5555`) in the field at the top of the menu and tap **Connect**. It does not use headset overlay windows, head tracking or Oculus props.
+
 > The APK uses a new signing key. **Uninstall the old app first**, then install the new APK.
 
 ## Install
